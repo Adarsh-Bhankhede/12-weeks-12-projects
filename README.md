@@ -29,7 +29,7 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 04** | 🏗️ Hangman Game             | Functions & data structure    | ✅ Completed    |
 | **Week 05** | 📱 QR Code Generator        | qrcode library          | ✅ Completed  |
 | **Week 06** | 📝 Spell Checker            | pyspellchecker lib & re module        | ✅ Completed  |
-| **Week 07** | 📰 News App                 | APIs & JSON            | ⏳ Upcoming  |
+| **Week 07** | ❌ Tic Tac Toe Game ⭕     | tkinter lib            | ✅ Completed  |
 | **Week 08** | 🌦️ Weather App              | API Integration        | ⏳ Upcoming  |
 | **Week 09** | 📊 Data Analysis Project    | Pandas & Visualization | ⏳ Upcoming  |
 | **Week 10** | 🤖 Machine Learning Project | Machine Learning       | ⏳ Upcoming  |
@@ -81,6 +81,7 @@ A simple Python program to generate a **QR Code** from user-provided text or a U
 🔗 **Project Repository:** [05-QR-code-generator](https://github.com/Adarsh-Bhankhede/05-QR-code-generator.git)
 
 ---
+
 ### Week 06 — 📝 Spell Checker App
 
 Build a Python-based Spell Checker App that identifies and corrects spelling mistakes in user-provided text.
@@ -89,13 +90,21 @@ Build a Python-based Spell Checker App that identifies and corrects spelling mis
 
 ---
 
+### Week 07 — ❌ Tic Tac Toe Game ⭕
+
+Build a Python-based Tic Tac Toe Game with a graphical user interface using the Tkinter library.
+
+🔗 **Project Repository:** [07-tic-tac-toe-game](https://github.com/Adarsh-Bhankhede/07-tic-tac-toe-game.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 06 / 12
-**Current Week:** Week 06
-**Status:** ✅ Week 06 Completed
+**Completed:** 07 / 12
+**Current Week:** Week 07
+**Status:** ✅ Week 07 Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -104,7 +113,7 @@ Week 03  ████████████  ✅ Completed
 Week 04  ████████████  ✅ Completed  
 Week 05  ████████████  ✅ Completed
 Week 06  ████████████  ✅ Completed
-Week 07  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 07  ████████████  ✅ Completed
 Week 08  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 09  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 10  ░░░░░░░░░░░░  ⏳ Upcoming
