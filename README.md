@@ -30,7 +30,7 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 05** | 📱 QR Code Generator        | qrcode library          | ✅ Completed  |
 | **Week 06** | 📝 Spell Checker            | pyspellchecker lib & re module        | ✅ Completed  |
 | **Week 07** | ❌ Tic Tac Toe Game ⭕     | tkinter lib            | ✅ Completed  |
-| **Week 08** | 🌦️ Weather App              | API Integration        | ⏳ Upcoming  |
+| **Week 08** | 💰 Personal Expense Tracker | pandas, matplotlib, datetime, csv modules       | ✅ Completed  |
 | **Week 09** | 📊 Data Analysis Project    | Pandas & Visualization | ⏳ Upcoming  |
 | **Week 10** | 🤖 Machine Learning Project | Machine Learning       | ⏳ Upcoming  |
 | **Week 11** | 🌐 FastAPI Project          | Backend & APIs         | ⏳ Upcoming  |
@@ -98,13 +98,21 @@ Build a Python-based Tic Tac Toe Game with a graphical user interface using the 
 
 ---
 
+### Week 08 — 💰 Personal Expense Tracker
+
+Build a Python-based Personal Expense Tracker to manage and analyse daily income and expenses.
+
+🔗 **Project Repository:** [08-personal-expense-tracker](https://github.com/Adarsh-Bhankhede/08-personal-expense-tracker.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 07 / 12
-**Current Week:** Week 07
-**Status:** ✅ Week 07 Completed
+**Completed:** 08 / 12
+**Current Week:** Week 08
+**Status:** ✅ Week 08 Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -114,7 +122,7 @@ Week 04  ████████████  ✅ Completed
 Week 05  ████████████  ✅ Completed
 Week 06  ████████████  ✅ Completed
 Week 07  ████████████  ✅ Completed
-Week 08  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 08  ████████████  ✅ Completed
 Week 09  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 10  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 11  ░░░░░░░░░░░░  ⏳ Upcoming
