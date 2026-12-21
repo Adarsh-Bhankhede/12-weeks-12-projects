@@ -31,7 +31,7 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 06** | 📝 Spell Checker            | pyspellchecker lib & re module        | ✅ Completed  |
 | **Week 07** | ❌ Tic Tac Toe Game ⭕     | tkinter lib            | ✅ Completed  |
 | **Week 08** | 💰 Personal Expense Tracker | pandas, matplotlib, datetime, csv modules       | ✅ Completed  |
-| **Week 09** | 📊 Data Analysis Project    | Pandas & Visualization | ⏳ Upcoming  |
+| **Week 09** | 📊 Zomato Exploratory Data Analysis Project    | Pandas & Visualization | ✅ Completed  |
 | **Week 10** | 🤖 Machine Learning Project | Machine Learning       | ⏳ Upcoming  |
 | **Week 11** | 🌐 FastAPI Project          | Backend & APIs         | ⏳ Upcoming  |
 | **Week 12** | 🚀 Final Portfolio Project  | Full Project           | ⏳ Upcoming  |
@@ -106,13 +106,22 @@ Build a Python-based Personal Expense Tracker to manage and analyse daily income
 
 ---
 
+### Week 09 — 🍽️ Zomato Exploratory Data Analysis Project
+
+
+Perform **Exploratory Data Analysis (EDA)** on a Zomato restaurant dataset using Python to understand restaurant categories, customer votes, ratings, online ordering, table booking, and approximate dining costs.
+
+🔗 **Project Repository:** [09-zomato-exploratory-data-analysis](https://github.com/Adarsh-Bhankhede/09-zomato-exploratory-data-analysis.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 08 / 12
-**Current Week:** Week 08
-**Status:** ✅ Week 08 Completed
+**Completed:** 09 / 12
+**Current Week:** Week 09
+**Status:** ✅ Week 09 Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -123,7 +132,7 @@ Week 05  ████████████  ✅ Completed
 Week 06  ████████████  ✅ Completed
 Week 07  ████████████  ✅ Completed
 Week 08  ████████████  ✅ Completed
-Week 09  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 09  ████████████  ✅ Completed
 Week 10  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 11  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 12  ░░░░░░░░░░░░  ⏳ Upcoming
