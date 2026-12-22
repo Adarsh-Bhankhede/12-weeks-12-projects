@@ -32,7 +32,7 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 07** | ❌ Tic Tac Toe Game ⭕     | tkinter lib            | ✅ Completed  |
 | **Week 08** | 💰 Personal Expense Tracker | pandas, matplotlib, datetime, csv modules       | ✅ Completed  |
 | **Week 09** | 📊 Zomato Exploratory Data Analysis Project    | Pandas & Visualization | ✅ Completed  |
-| **Week 10** | 🤖 Machine Learning Project | Machine Learning       | ⏳ Upcoming  |
+| **Week 10** | 🛍️ Customer Trends Data Analysis Project | Python, SQL, Power BI      | ✅ Completed   |
 | **Week 11** | 🌐 FastAPI Project          | Backend & APIs         | ⏳ Upcoming  |
 | **Week 12** | 🚀 Final Portfolio Project  | Full Project           | ⏳ Upcoming  |
 
@@ -115,13 +115,21 @@ Perform **Exploratory Data Analysis (EDA)** on a Zomato restaurant dataset using
 
 ---
 
+### Week 10 — 🛍️ Customer Trends Data Analysis Project
+
+Perform Customer Shopping Behavior Analysis using transactional data from 3,900 customer purchases to understand shopping patterns, spending behavior, product preferences, customer segments, and subscription trends.
+
+🔗 **Project Repository:** [10-customer-trends-data-analysis-project](https://github.com/Adarsh-Bhankhede/10-customer-trends-data-analysis-project.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 09 / 12
-**Current Week:** Week 09
-**Status:** ✅ Week 09 Completed
+**Completed:** 10 / 12
+**Current Week:** Week 10
+**Status:** ✅ Week 10 Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -133,7 +141,7 @@ Week 06  ████████████  ✅ Completed
 Week 07  ████████████  ✅ Completed
 Week 08  ████████████  ✅ Completed
 Week 09  ████████████  ✅ Completed
-Week 10  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 10  ████████████  ✅ Completed
 Week 11  ░░░░░░░░░░░░  ⏳ Upcoming
 Week 12  ░░░░░░░░░░░░  ⏳ Upcoming
 ```
