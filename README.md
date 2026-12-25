@@ -33,7 +33,7 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 08** | 💰 Personal Expense Tracker | pandas, matplotlib, datetime, csv modules       | ✅ Completed  |
 | **Week 09** | 📊 Zomato Exploratory Data Analysis Project    | Pandas & Visualization | ✅ Completed  |
 | **Week 10** | 🛍️ Customer Trends Data Analysis Project | Python, SQL, Power BI      | ✅ Completed   |
-| **Week 11** | 🌐 FastAPI Project          | Backend & APIs         | ⏳ Upcoming  |
+| **Week 11** | 🎵 Music Recommendation System          | pandas, sklearn, nltk, re, streamlit         | ✅ Completed  |
 | **Week 12** | 🚀 Final Portfolio Project  | Full Project           | ⏳ Upcoming  |
 
 > **Note:** This roadmap is flexible. Projects may be changed or added based on what I learn during the journey.
@@ -123,13 +123,21 @@ Perform Customer Shopping Behavior Analysis using transactional data from 3,900 
 
 ---
 
+### Week 11 — 🎵 Music Recommendation System 
+
+A content-based music recommendation application that suggests songs similar to a selected song by analyzing song lyrics. It uses **TF-IDF vectorization** to convert lyrics into numerical features and **cosine similarity** to find songs with similar lyrical content. The recommendations are displayed through an interactive Streamlit web app.
+
+🔗 **Project Repository:** [11-music-recommendation-system](https://github.com/Adarsh-Bhankhede/11-music-recommendation-system.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 10 / 12
-**Current Week:** Week 10
-**Status:** ✅ Week 10 Completed
+**Completed:** 11 / 12
+**Current Week:** Week 11
+**Status:** ✅ Week 11 Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -142,7 +150,7 @@ Week 07  ████████████  ✅ Completed
 Week 08  ████████████  ✅ Completed
 Week 09  ████████████  ✅ Completed
 Week 10  ████████████  ✅ Completed
-Week 11  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 11  ████████████  ✅ Completed
 Week 12  ░░░░░░░░░░░░  ⏳ Upcoming
 ```
 
