@@ -1,11 +1,14 @@
-# 🚀 12 Weeks → 12+ Projects
+# 🚀 12 Weeks → 12 Projects
 
-Welcome to my **12 Weeks → 12+ Projects** journey!
+Welcome to my 12 Weeks → 12 Projects journey!
 
-I am taking this challenge to improve my programming skills by **building and publishing projects consistently on GitHub**.
+I started this challenge with one simple goal: improve my programming skills by building and publishing projects consistently on GitHub.
 
-The goal is to complete **at least one project every week for 12 weeks**. If I complete more than one project in a week, I will publish those projects as well.
+The target was to complete at least one project every week for 12 weeks. During this journey, I explored Python programming, problem-solving, data analysis, machine learning, and application development.
 
+Today, I am proud to say that **I successfully completed all 12 projects! 💪**
+
+This may not be a huge achievement for everyone, but it means a lot to me. I have often started learning something new and left it halfway. This time, I stayed consistent, completed my target, and kept my promise to myself.
 ---
 
 ## 🎯 Goals
@@ -34,9 +37,8 @@ The goal is to complete **at least one project every week for 12 weeks**. If I c
 | **Week 09** | 📊 Zomato Exploratory Data Analysis Project    | Pandas & Visualization | ✅ Completed  |
 | **Week 10** | 🛍️ Customer Trends Data Analysis Project | Python, SQL, Power BI      | ✅ Completed   |
 | **Week 11** | 🎵 Music Recommendation System          | pandas, sklearn, nltk, re, streamlit         | ✅ Completed  |
-| **Week 12** | 🚀 Final Portfolio Project  | Full Project           | ⏳ Upcoming  |
+| **Week 12** | 💳 Explainable AI Based Credit Risk Assessment  | Complete Datascience Project         | ✅ Completed  |
 
-> **Note:** This roadmap is flexible. Projects may be changed or added based on what I learn during the journey.
 
 ---
 
@@ -131,13 +133,21 @@ A content-based music recommendation application that suggests songs similar to 
 
 ---
 
+### Week 12 — 💳 Explainable AI Based Credit Risk Assessment
+
+An Explainable Credit Risk Assessment project that predicts the probability of a loan applicant defaulting and classifies the applicant as Low Risk or High Risk using a selected classification threshold.
+
+🔗 **Project Repository:** [12-explainableAI-based-credit-risk-assessment](https://github.com/Adarsh-Bhankhede/12-explainableAI-based-credit-risk-assessment.git)
+
+---
+
 
 ## 📈 Progress
 
 **Minimum Goal:** 12 Projects
-**Completed:** 11 / 12
-**Current Week:** Week 11
-**Status:** ✅ Week 11 Completed
+**Completed:** 12 / 12
+**Current Week:** Week 12
+**Status:** 🎉 Challenge Successfully Completed
 
 ```text
 Week 01  ████████████  ✅ Completed
@@ -151,9 +161,9 @@ Week 08  ████████████  ✅ Completed
 Week 09  ████████████  ✅ Completed
 Week 10  ████████████  ✅ Completed
 Week 11  ████████████  ✅ Completed
-Week 12  ░░░░░░░░░░░░  ⏳ Upcoming
+Week 12  ████████████  ✅ Completed
 ```
-
+🎯 12 Weeks | 12 Projects | 100% Completed
 ---
 
 ## 🔄 My Approach
@@ -178,23 +188,31 @@ Push to GitHub
 
 ---
 
-## 💡 What I Want to Learn
+## 💡 What I Learned & Improved
 
-Throughout these 12 weeks, I want to improve my knowledge of:
-
-* Python
-* Problem Solving
+* During these 12 weeks, I gained practical experience with:
+* Python Programming & Problem Solving
 * Git & GitHub
-* APIs
-* Data Handling
-* Data Analysis
+* Data Handling and Cleaning
+* Exploratory Data Analysis
+* Data Visualization
+* SQL and Power BI
 * Machine Learning
-* Backend Development
-* Project Development
+* Model Evaluation and Explainability
+* APIs and Backend Development
+* Building and Documenting Projects
 
----
+More importantly, I learned the value of consistency, practice, and completing what I start.
 
-## 🔥 The Challenge
+## 🔥 Challenge Completed. Learning Continues.
 
-> **One week. At least one project. Continuous improvement.**
+12 Weeks. 12 Projects. One promise kept.
+
+This challenge was not just about writing code or uploading projects to GitHub. It was about building a habit of learning, practicing, and finishing what I started.
+
+I am proud of this milestone, and I know this is only the beginning.
+
+Next goal: Keep building, keep learning, and keep growing. 🚀
+
+> **Thanks for visiting my project journey! ⭐**
 
